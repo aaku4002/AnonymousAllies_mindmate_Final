@@ -1,0 +1,8 @@
+{
+  "name": "MindMate",
+  "description": "An AI-powered emotional support platform pairing people seeking comfort with empathetic listeners via secure anonymous chat, complete with reflective journaling, real-time AI moderation, and wellness growth points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

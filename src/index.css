@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,300;0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-serif: "Playfair Display", "Lora", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary: #4A6D7C;
+  --color-primary-dark: #385360;
+  --color-accent-blue: #4A6D7C;
+  --color-bg-base: #FDFBF7;
+  --color-bg-card: #ffffff;
+  --color-bg-soft: #FAF8F4;
+  --color-bg-tint: #E8F1F2;
+  --color-text-dark: #1A1C1E;
+  --color-text-main: #2D3436;
+  --color-text-muted: #9A958F;
+  --color-border-clean: #EAE7E2;
+}
+
+/* Custom visual polish */
+body {
+  font-family: var(--font-sans);
+  background-color: #FDFBF7; /* Creamy warm minimalist background */
+  color: #2D3436; /* Dark charcoal gray text */
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar to keep it sleek */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(74, 109, 124, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(74, 109, 124, 0.4);
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.03);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s infinite ease-in-out;
+}
+
+.bg-radial-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(74, 109, 124, 0.12) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+.bg-radial-green-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+.bg-radial-purple-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scale-up {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in-quick {
+  animation: fade-in 0.12s ease-out forwards;
+}
+
+.animate-scale-up {
+  animation: scale-up 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+

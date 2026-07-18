@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap");
+
+.mm-login {
+  --mm-bg: #f3f3f2;
+  --mm-surface: #ffffff;
+  --mm-border: #e7e7e5;
+  --mm-text: #14141a;
+  --mm-text-muted: #7a7a80;
+  --mm-black: #111114;
+  --mm-radius-lg: 28px;
+  --mm-radius-sm: 14px;
+
+  min-height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+  background: radial-gradient(circle at 50% 0%, #fbfbfa 0%, #ebebe9 100%);
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--mm-text);
+  box-sizing: border-box;
+}
+
+.mm-login * {
+  box-sizing: border-box;
+}
+
+.mm-login__card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--mm-surface);
+  border-radius: var(--mm-radius-lg);
+  padding: 44px 36px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 40px 70px -35px rgba(20, 20, 26, 0.25);
+}
+
+.mm-login__avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #f4f4f3;
+  box-shadow: 0 0 0 10px #fafafa, 0 12px 24px -12px rgba(20, 20, 26, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--mm-text);
+  margin-bottom: 20px;
+}
+
+.mm-login__title {
+  font-family: "Sora", sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  margin: 0 0 6px;
+}
+
+.mm-login__subtitle {
+  font-size: 14px;
+  color: var(--mm-text-muted);
+  margin: 0 0 28px;
+}
+
+.mm-field {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.mm-field__label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--mm-text-muted);
+  margin-bottom: 8px;
+}
+
+.mm-field__input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--mm-border);
+  background: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: var(--mm-text);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mm-field__input::placeholder {
+  color: #b9b9b6;
+}
+
+.mm-field__input:focus {
+  border-color: var(--mm-black);
+  box-shadow: 0 0 0 3px rgba(17, 17, 20, 0.08);
+}
+
+.mm-login__submit {
+  width: 100%;
+  padding: 15px;
+  border-radius: 999px;
+  border: none;
+  background: var(--mm-black);
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.mm-login__submit:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.mm-login__link {
+  background: none;
+  border: none;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mm-text);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mm-login__footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 24px;
+  font-size: 12px;
+  color: var(--mm-text-muted);
+}
